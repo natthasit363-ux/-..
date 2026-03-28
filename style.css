@@ -1,0 +1,47 @@
+body {
+    font-family:Verdana,Tahoma, sans-serif;
+    background-color: rgb(163, 232, 241);
+    margin: 0;
+    padding: 0;
+}
+/* ควบคุม header */
+header{
+    background-color: rgb(211, 235, 125);
+    color: rgb(136, 95, 57);
+    padding: 1cm 0;
+}
+/* แต่ง nav */
+nav ul {
+    list-style-type:none;
+    padding: 0;
+    text-align: center;
+    font-family: "Charm", cursive;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+/* แต่ง link a href*/
+nav ul li a {
+    color: rgb(64, 216, 110);
+    text-decoration: none;
+}
+/* ตกแต่งส่วน main */
+main {
+    padding: 20px;
+    text-align: center;
+    font-family: "Charm", cursive;
+}
+    /* แต่งรูป */
+img {
+    max-width: 25%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 15px;
+    }
+    /* ตกแต่งส่วนท้าย */
+footer{
+        text-align: center;
+        background-color: rgb(219, 247, 142);
+        font-family: "Charm", cursive;
+    }
